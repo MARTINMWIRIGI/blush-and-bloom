@@ -56,18 +56,89 @@ body{background:radial-gradient(ellipse at 8% 8%,#fff0f7 0,transparent 34%),var(
 .trust-ribbon b{color:#e60074;font-size:15px}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.wa-float,.announcement,.hero-note{animation:none}}
 
+
+.finder-section{padding:88px 5%;background:radial-gradient(circle at 12% 15%,#ffd6e9 0,transparent 34%),linear-gradient(135deg,#fff5fa,#ffe8f2 55%,#fff9fc)}
+.finder-wrap{max-width:1160px;margin:auto;display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,6vw,80px);align-items:center}
+.finder-intro h2{font:500 clamp(40px,5vw,60px)/1.02 'Playfair Display';letter-spacing:-.045em;margin:17px 0;color:#48182f}
+.finder-intro h2 em{color:#e60074}.finder-intro p{font-size:13px;line-height:1.9;color:#806273;max-width:390px}
+.finder-note{margin-top:28px;color:#a20a5b;font-size:11px;letter-spacing:.04em}.finder-note span{font-size:18px;margin-right:8px}
+.finder-card{background:#fffdfd;border:1px solid #f4cadd;border-radius:16px;padding:clamp(22px,4vw,38px);box-shadow:0 24px 70px #b90b6817}
+.finder-progress{display:flex;justify-content:space-between;align-items:center;gap:15px;color:#b20a62;font-size:9px;letter-spacing:.15em;font-weight:700;margin-bottom:28px}
+.finder-progress>div{height:4px;background:#f9dce9;border-radius:5px;width:35%;overflow:hidden}.finder-progress i{display:block;width:33.33%;height:100%;background:#e60074;transition:width .3s}
+.finder-question{margin:0 0 23px}.finder-question label{display:block;font:500 19px 'Playfair Display';margin-bottom:12px;color:#49243a}
+.finder-options{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.finder-choice{background:#fff8fb;border:1px solid #f2d5e3;border-radius:10px;text-align:left;padding:14px;color:#58334a;display:grid;grid-template-columns:28px 1fr;align-items:center;column-gap:8px;transition:.2s}
+.finder-choice>span{grid-row:span 2;color:#e60074;font-size:22px}.finder-choice strong{font-size:12px}.finder-choice small{font-size:10px;color:#927789;margin-top:3px}
+.finder-choice.selected{border-color:#e60074;background:#fff0f7;box-shadow:inset 0 0 0 1px #e6007420}
+.finder-select{width:100%;padding:14px 13px;border:1px solid #efd2e0;border-radius:8px;background:#fff9fc;color:#58334a;font-size:12px;outline-color:#e60074}
+.finder-submit{width:100%;margin:2px 0 0}
+.finder-disclaimer{font-size:9px;line-height:1.7;color:#987e8e;margin:14px 0 0}
+.finder-results{border-top:1px solid #f1d6e3;margin-top:24px;padding-top:22px}
+.finder-results h3{font:500 27px 'Playfair Display';margin:0 0 7px;color:#48182f}
+.finder-results>p{font-size:11px;line-height:1.7;color:#806273}
+.finder-picks{display:grid;gap:10px;margin:17px 0}
+.finder-pick{display:flex;justify-content:space-between;gap:15px;align-items:center;padding:13px;background:#fff5fa;border:1px solid #f6dce8;border-radius:9px}
+.finder-pick strong{display:block;font:500 16px 'Playfair Display'}.finder-pick small{display:block;color:#967b8c;font-size:10px;margin-top:4px}.finder-pick b{white-space:nowrap;font-size:12px;color:#a20a5b}
+.finder-pick a{font-size:10px;color:#d40070;text-decoration:underline;display:inline-block;margin-top:6px}
+.finder-results .btn{width:100%;margin-top:8px}.finder-reset{display:block;margin:13px auto 0;border:0;background:none;color:#a20a5b;font-size:11px;text-decoration:underline;cursor:pointer}
+.finder-empty{padding:15px;background:#fff5fa;border-radius:8px;font-size:11px;color:#806273;line-height:1.7}
+@media(max-width:760px){.finder-section{padding:65px 6%}.finder-wrap{grid-template-columns:1fr;gap:28px}.finder-intro h2{font-size:44px}.finder-note{margin-top:15px}}
+@media(max-width:380px){.finder-options{grid-template-columns:1fr}.finder-pick{align-items:flex-start;flex-direction:column}}
+
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"OnlineStore","name":"Blush & Bloom","url":"https://blush-and-bloom-zeta.vercel.app/","description":"A feel-good beauty destination for skincare and haircare in Kenya.","areaServed":{"@type":"Country","name":"Kenya"},"contactPoint":{"@type":"ContactPoint","contactType":"customer service","telephone":"+254703823398","availableLanguage":["English","Swahili"]}}</script>
 </head>
 <body>
 <div class="announcement">A little love for your everyday glow · Orders made easy on WhatsApp</div>
 <header class="header"><nav class="nav"><a class="brand" href="#" aria-label="Blush and Bloom home"><span class="brand-mark">b.</span><span class="brand-name">blush <span>&</span> bloom</span></a>
-<div class="navlinks" id="navlinks"><a href="#story">Our story</a><a href="#shop">Shop all</a><a href="#ritual">The ritual edit</a><a href="#faq">Help & FAQs</a></div>
+<div class="navlinks" id="navlinks"><a href="#story">Our story</a><a href="#shop">Shop all</a><a href="#routine-finder">Find my routine</a><a href="#ritual">The ritual edit</a><a href="#faq">Help & FAQs</a></div>
 <div class="nav-actions"><a class="icon-btn" href="#shop" aria-label="Search products">⌕</a><a class="icon-btn" href="#shop" aria-label="Your order">♡<span class="cart-count" id="cart-count">0</span></a><a class="btn" href="https://wa.me/254703823398?text=Hello%20Blush%20%26%20Bloom%2C%20I%27d%20love%20to%20shop." target="_blank" rel="noopener">Let's chat ↗</a><button class="icon-btn menu-toggle" id="menu-toggle" aria-label="Open menu">☰</button></div></nav></header>
 <main>
 <section class="hero"><div class="hero-shell"><div class="hero-copy"><span class="eyebrow">Beauty that feels like you</span><h1>Your glow.<br><em>Your way.</em></h1><p>Little rituals, lovely moments. Discover feel-good skincare and haircare picks to make the everyday feel a little more beautiful.</p><a class="btn" href="#shop">Find your favourites <span>↗</span></a><div class="hero-controls" id="hero-dots"><button class="dot active" aria-label="Slide 1"></button><button class="dot" aria-label="Slide 2"></button><button class="dot" aria-label="Slide 3"></button></div></div><div class="hero-visual" id="hero-visual" role="img" aria-label="Beauty and skincare editorial still life"></div><div class="hero-note"><small>A moment for you</small><strong>Make self-care your love language.</strong></div></div></section>
 <div class="ticker">A softer kind of self-care ✳ Feel lovely in your own skin ✳ Your everyday, beautifully ✳</div><div class="trust-ribbon"><span><b>♡</b> Personal WhatsApp support</span><span><b>✧</b> Availability confirmed before payment</span><span><b>❀</b> Delivery details agreed upfront</span><span><b>✓</b> Clear order confirmation</span></div>
 <section class="section"><div class="intro-grid"><div class="intro-image" role="img" aria-label="Elegant skincare products and beauty essentials"></div><div class="intro-copy"><span class="eyebrow">Welcome to your happy place</span><h2>Because you deserve to feel <em>lovely.</em></h2><p>Beauty isn't about changing who you are. It's about finding the little things that help you feel comfortable, confident and completely yourself. We're here for the everyday essentials, the fresh starts and the small moments that are just yours.</p><p>Explore a considered edit of skincare and haircare favourites, then order with a friendly WhatsApp chat. Simple, personal and made for your routine.</p><div class="signature">With love, Blush & Bloom</div><a class="btn btn-outline" href="#story">A little about us ↗</a></div></div></section>
+
+<section class="finder-section" id="routine-finder">
+  <div class="finder-wrap">
+    <div class="finder-intro">
+      <span class="eyebrow">Your little beauty concierge</span>
+      <h2 class="serif">A routine that feels <em>like you.</em></h2>
+      <p>Three quick choices. A few thoughtful picks from our current edit. No pressure, no complicated beauty language.</p>
+      <div class="finder-note"><span>✧</span> Takes about 30 seconds · No sign-up · Just for product discovery</div>
+    </div>
+    <div class="finder-card">
+      <div class="finder-progress"><span id="finder-progress-label">YOUR EDIT · 1 OF 3</span><div><i id="finder-progress-bar"></i></div></div>
+      <div class="finder-question">
+        <label for="finder-category">01 — What would you love to focus on?</label>
+        <div class="finder-options" id="finder-category-options">
+          <button type="button" class="finder-choice selected" data-category="skin"><span>♡</span><strong>Skin care</strong><small>Face & body essentials</small></button>
+          <button type="button" class="finder-choice" data-category="hair"><span>✿</span><strong>Hair care</strong><small>Wash-day & hair rituals</small></button>
+        </div>
+      </div>
+      <div class="finder-question">
+        <label for="finder-goal">02 — What kind of ritual are you after?</label>
+        <select id="finder-goal" class="finder-select">
+          <option value="complete">A little bit of everything</option>
+          <option value="cleanse">A fresh, clean start</option>
+          <option value="hydrate">Everyday body care</option>
+          <option value="protect">Daytime face protection</option>
+        </select>
+      </div>
+      <div class="finder-question">
+        <label for="finder-budget">03 — What budget should we keep in mind?</label>
+        <select id="finder-budget" class="finder-select">
+          <option value="0">Show me all options</option>
+          <option value="500">Up to KES 500</option>
+          <option value="800">Up to KES 800</option>
+          <option value="1200">Up to KES 1,200</option>
+        </select>
+      </div>
+      <button class="btn finder-submit" id="finder-submit" type="button">Find my little ritual <span>↗</span></button>
+      <p class="finder-disclaimer">A friendly shopping guide, not a skin or scalp assessment. Always check the product label and directions. If you have a persistent or concerning skin or scalp issue, ask a qualified professional.</p>
+      <div id="finder-results" class="finder-results" aria-live="polite" hidden></div>
+    </div>
+  </div>
+</section>
 <section class="shop-section" id="shop"><div class="section"><div class="section-head"><span class="eyebrow">The feel-good edit</span><h2>Little things. Lovely rituals.</h2><p>Meet your next everyday favourite. Browse our starter edit and message us to confirm availability before placing your order.</p></div>
 <div class="shop-tools"><div class="filters"><button class="filter active" data-filter="all">All favourites</button><button class="filter" data-filter="skin">Skin care</button><button class="filter" data-filter="hair">Hair care</button></div><input class="search" id="search" type="search" placeholder="Find your favourite..." aria-label="Search products"></div>
 <div class="products" id="products"></div></div></section>
@@ -106,6 +177,44 @@ document.getElementById('search').addEventListener('input',render);
 const orderLink=document.createElement('a');orderLink.className='btn';orderLink.textContent='Order on WhatsApp ↗';orderLink.style.margin='28px auto 0';orderLink.style.display='flex';orderLink.style.width='fit-content';orderLink.href='#';orderLink.addEventListener('click',e=>{e.preventDefault();if(!basket.length){window.open('https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent('Hello Blush & Bloom, please help me explore your products.'),'_blank');return}const lines=basket.map(x=>{const p=products.find(y=>y.id===x.id);return x.qty+' × '+p.name+' ('+p.size+') — '+money(p.price*x.qty)});const total=basket.reduce((s,x)=>s+products.find(p=>p.id===x.id).price*x.qty,0);const msg='Hello Blush & Bloom! I would like to enquire about this order:\n\n'+lines.join('\n')+'\n\nEstimated catalogue total: '+money(total)+'\n\nPlease confirm availability, delivery options and final total.';window.open('https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(msg),'_blank')});document.getElementById('products').after(orderLink);
 document.getElementById('menu-toggle').addEventListener('click',()=>document.getElementById('navlinks').classList.toggle('open'));document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));
 const slides=['https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=1600&q=85','https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1600&q=85','https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=1600&q=85'];let slide=0;const visual=document.getElementById('hero-visual');function setSlide(n){slide=n;visual.style.backgroundImage='url("'+slides[n]+'")';document.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('active',i===n))}document.querySelectorAll('.dot').forEach((d,i)=>d.addEventListener('click',()=>setSlide(i)));setSlide(0);if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>setSlide((slide+1)%slides.length),6500);
+
+let finderCategory='skin';
+document.querySelectorAll('.finder-choice').forEach(btn=>btn.addEventListener('click',()=>{
+  finderCategory=btn.dataset.category;
+  document.querySelectorAll('.finder-choice').forEach(x=>x.classList.toggle('selected',x===btn));
+  const goal=document.getElementById('finder-goal');
+  goal.innerHTML=finderCategory==='skin'
+    ? '<option value="complete">A little bit of everything</option><option value="cleanse">A fresh, clean start</option><option value="hydrate">Everyday body care</option><option value="protect">Daytime face protection</option>'
+    : '<option value="complete">A little bit of everything</option><option value="cleanse">A fresh wash-day start</option><option value="treat">A treatment step</option><option value="nourish">Everyday hair nourishment</option>';
+}));
+document.getElementById('finder-submit').addEventListener('click',()=>{
+  const goal=document.getElementById('finder-goal').value;
+  const budget=Number(document.getElementById('finder-budget').value);
+  const skinMap={complete:['nivea-facewash','nivea-lotion','nivea-spf'],cleanse:['nivea-facewash'],hydrate:['nivea-lotion'],protect:['nivea-spf']};
+  const hairMap={complete:['miadi-shampoo','miadi-treatment','miadi-hairfood'],cleanse:['miadi-shampoo'],treat:['miadi-treatment'],nourish:['miadi-hairfood']};
+  const ids=(finderCategory==='skin'?skinMap:hairMap)[goal]||[];
+  const selected=ids.map(id=>products.find(p=>p.id===id)).filter(Boolean);
+  const affordable=budget?selected.filter(p=>p.price<=budget):selected;
+  const total=affordable.reduce((sum,p)=>sum+p.price,0);
+  const results=document.getElementById('finder-results');
+  const label=finderCategory==='skin'?'skin-care':'hair-care';
+  document.getElementById('finder-progress-label').textContent='YOUR EDIT · COMPLETE';
+  document.getElementById('finder-progress-bar').style.width='100%';
+  let html='<h3>Your little '+(finderCategory==='skin'?'skin':'hair')+' edit ✧</h3><p>Based on the category and routine you selected, here are catalogue picks to explore. Check each product’s label and directions before use.</p>';
+  if(affordable.length){
+    html+='<div class="finder-picks">'+affordable.map(p=>'<div class="finder-pick"><div><strong>'+p.name+'</strong><small>'+p.size+' · '+(p.category==='skin'?'Skin care':'Hair care')+'</small><a href="/products/'+p.slug+'">Explore product details ↗</a></div><b>'+money(p.price)+'</b></div>').join('')+'</div>';
+    html+='<p><strong>Catalogue estimate: '+money(total)+'</strong><br><small>Before delivery. Availability and final pricing are confirmed with you on WhatsApp.</small></p>';
+  }else{
+    html+='<div class="finder-empty">None of the suggested picks fit that budget. Try a higher budget or browse the full '+label+' edit. We can also help you check current options.</div>';
+  }
+  const chosen=affordable.length?affordable:selected;
+  const msg='Hello Blush & Bloom! I used the routine finder.\nCategory: '+label+'\nMy routine choice: '+goal+'\nBudget: '+(budget?'Up to KES '+budget:'Flexible')+'\nProducts I would like to ask about: '+(chosen.map(p=>p.name+' ('+p.size+')').join(', ')||'Please suggest an option within my budget')+'.\nPlease confirm current availability, delivery options and final total.';
+  html+='<a class="btn" href="https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(msg)+'" target="_blank" rel="noopener">Ask about my edit on WhatsApp ↗</a>';
+  html+='<button type="button" class="finder-reset" id="finder-reset">↺ Change my answers</button>';
+  results.innerHTML=html;results.hidden=false;
+  document.getElementById('finder-reset').addEventListener('click',()=>{results.hidden=true;document.getElementById('finder-progress-label').textContent='YOUR EDIT · 1 OF 3';document.getElementById('finder-progress-bar').style.width='33.33%';document.getElementById('routine-finder').scrollIntoView({behavior:'smooth',block:'center'})});
+  results.scrollIntoView({behavior:'smooth',block:'nearest'});
+});
 document.getElementById('year').textContent=new Date().getFullYear();render();if('IntersectionObserver' in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');revealObserver.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll('.section,.bundle,.hero-shell,.trust-ribbon,.promise-item,.faq details').forEach(el=>{el.classList.add('reveal');revealObserver.observe(el)})}
 </script>
 </body></html>
