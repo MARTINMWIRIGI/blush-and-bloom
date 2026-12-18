@@ -207,7 +207,7 @@ document.getElementById('finder-submit').addEventListener('click',()=>{
   }else{
     html+='<div class="finder-empty">None of the suggested picks fit that budget. Try a higher budget or browse the full '+label+' edit. We can also help you check current options.</div>';
   }
-  const chosen=affordable.length?affordable:selected;
+  const chosen=affordable;
   const msg='Hello Blush & Bloom! I used the routine finder.\nCategory: '+label+'\nMy routine choice: '+goal+'\nBudget: '+(budget?'Up to KES '+budget:'Flexible')+'\nProducts I would like to ask about: '+(chosen.map(p=>p.name+' ('+p.size+')').join(', ')||'Please suggest an option within my budget')+'.\nPlease confirm current availability, delivery options and final total.';
   html+='<a class="btn" href="https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(msg)+'" target="_blank" rel="noopener">Ask about my edit on WhatsApp ↗</a>';
   html+='<button type="button" class="finder-reset" id="finder-reset">↺ Change my answers</button>';
