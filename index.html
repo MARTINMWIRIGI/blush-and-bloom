@@ -131,6 +131,42 @@ a.btn{max-width:100%;overflow-wrap:anywhere}
   .hero-visual{width:100%;height:clamp(250px,78vw,390px);min-height:0;opacity:1;inset:auto}
   .hero-note{right:14px;bottom:14px;max-width:165px;padding:13px 15px}
 }
+
+/* Homepage hero and welcome section refinements */
+.hero{width:100%;max-width:none;padding:24px 0 54px}
+.hero-shell{display:flex;flex-direction:column;position:relative;width:100%;min-height:clamp(500px,58vw,720px);overflow:hidden}
+.hero-visual{display:flex;flex:1 1 auto;width:100%;min-height:clamp(500px,58vw,720px);height:100%;background-size:cover;background-position:center}
+.hero-visual:after{background:linear-gradient(90deg,rgba(43,13,31,.42) 0%,rgba(43,13,31,.18) 46%,rgba(43,13,31,0) 78%)}
+.hero-copy{position:absolute;inset:0 auto 0 0;width:min(58%,720px);min-height:100%;padding:clamp(30px,7vw,100px);display:flex;align-items:flex-start;justify-content:center;background:linear-gradient(90deg,rgba(255,235,245,.97) 0%,rgba(255,226,240,.91) 68%,rgba(255,226,240,.12) 100%);backdrop-filter:blur(1.5px)}
+.hero-copy .eyebrow{color:#a9005b}
+.hero-copy h1{color:#42152f;text-align:left}
+.hero-copy p{color:#624052;text-align:left}
+.hero-copy .btn{align-self:flex-start}
+.hero-controls{align-self:flex-start}
+.hero-note{z-index:3}
+.intro-grid{display:flex;flex-direction:column;align-items:stretch;gap:30px}
+.intro-copy{order:0;width:100%;max-width:850px}
+.intro-image{order:1;display:block;width:100%;height:clamp(300px,52vw,620px);min-height:0;background-position:center;background-size:cover}
+.intro-image:after{inset:14px}
+@media(max-width:900px){
+ .hero{padding:12px 0 38px}
+ .hero-shell{min-height:560px}
+ .hero-visual{min-height:560px;position:relative;inset:auto;opacity:1}
+ .hero-copy{width:min(76%,650px);padding:clamp(30px,7vw,64px);background:linear-gradient(90deg,rgba(255,235,245,.96) 0%,rgba(255,226,240,.88) 72%,rgba(255,226,240,.1) 100%)}
+ .intro-grid{gap:24px}
+ .intro-image{height:clamp(280px,58vw,480px)}
+}
+@media(max-width:640px){
+ .hero{padding:8px 0 30px}
+ .hero-shell,.hero-visual{min-height:540px}
+ .hero-copy{width:88%;padding:38px 7%;background:linear-gradient(90deg,rgba(255,235,245,.97) 0%,rgba(255,226,240,.9) 78%,rgba(255,226,240,.18) 100%)}
+ .hero h1{font-size:clamp(46px,13vw,58px)}
+ .hero-copy p{max-width:300px;font-size:13px}
+ .hero-note{right:14px;bottom:14px}
+ .intro-grid{gap:22px}
+ .intro-image{height:320px;width:100%}
+}
+
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"OnlineStore","name":"Blush & Bloom","url":"https://blush-and-bloom-zeta.vercel.app/","description":"A feel-good beauty destination for skincare and haircare in Kenya.","areaServed":{"@type":"Country","name":"Kenya"},"contactPoint":{"@type":"ContactPoint","contactType":"customer service","telephone":"+254703823398","availableLanguage":["English","Swahili"]}}</script>
 </head>
