@@ -11,4 +11,70 @@ main{max-width:1240px;margin:auto;padding:0 5%}.crumb{font-size:11px;color:#a17b
 @media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.navlinks{gap:12px;font-size:10px}.footer-inner{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){.nav{padding:11px 5%;grid-template-columns:auto 1fr auto}.brand-name{font-size:19px}.navlinks{display:none}.menu-toggle{display:block}.grid{grid-template-columns:1fr}.product-image{height:230px}.hero{padding-top:28px}.footer-inner{grid-template-columns:1fr 1fr;gap:25px}.footer-inner>div:first-child{grid-column:1/-1}.footer-bottom{flex-direction:column;gap:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+</style><style id="sitewide-responsive-alignment">
+/* Site-wide layout and responsive consistency */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{width:100%;max-width:100%;overflow-x:clip}
+img,video,svg{max-width:100%}
+img{height:auto}
+main{min-width:0}
+main>section,main>.content,main>.product-hero{min-width:0}
+.hero,.content,.product-hero,.section,.section-title,.crumb{width:min(100% - 40px,1180px);margin-left:auto;margin-right:auto}
+.crumb{overflow-wrap:anywhere}
+.hero p,.content p,.section-head p,.section-title p{max-width:720px}
+.hero h1,.content h1,.product-hero h1{overflow-wrap:break-word}
+.grid{width:100%;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:clamp(14px,2vw,22px)}
+.grid>.card{min-width:0;height:100%}
+.card h2,.card p{overflow-wrap:anywhere}
+.product-card .product-image{width:100%;height:clamp(190px,23vw,270px);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.product-card .product-image img{width:100%;height:100%;object-fit:contain}
+.product-card .product-info{min-width:0}
+.product-card .price{font-variant-numeric:tabular-nums}
+.hero-art{width:min(100% - 40px,1180px);margin:24px auto 34px;min-height:180px}
+.hero-gallery{width:100%;max-width:100%;overflow:hidden}
+.hero-gallery-track{width:100%}
+.hero-gallery-track img{width:100%;height:auto;object-fit:cover}
+.product-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(24px,5vw,64px);padding:clamp(24px,4vw,52px) 0}
+.product-hero>.photo,.product-hero>.info{min-width:0;width:100%}
+.product-hero .photo{display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:18px}
+.product-hero .photo img{display:block;width:100%;max-height:620px;object-fit:contain}
+.product-hero .info h1{font-size:clamp(30px,4vw,52px);line-height:1.12}
+.product-hero .info p{max-width:650px}
+.product-hero .meta{display:flex;flex-wrap:wrap;gap:8px}
+.product-hero .btn,.product-hero .wa-order{max-width:100%;white-space:normal}
+footer.site-footer{width:100%;margin-top:clamp(44px,7vw,84px);padding:clamp(34px,5vw,62px) max(20px,calc((100vw - 1180px)/2)) 22px;overflow:hidden}
+.site-footer-inner,.footer-inner{width:100%;max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.25fr .9fr 1fr 1.1fr;gap:clamp(18px,3vw,38px);align-items:start}
+.site-footer-inner>*,.footer-inner>*{min-width:0}
+.site-footer-brand,.footer-brand{display:inline-block;max-width:100%;overflow-wrap:anywhere}
+.site-footer-copy,.footer-copy,.footer-col p{max-width:360px;line-height:1.85}
+.site-footer-links,.site-footer-connect,.footer-col{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+.site-footer-links a,.footer-col a{max-width:100%;overflow-wrap:anywhere;line-height:1.7}
+.site-footer-bottom,.footer-bottom{width:100%;max-width:1180px;margin:30px auto 0;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.footer-chat,.site-footer-connect .footer-chat{max-width:100%;white-space:normal}
+@media(max-width:980px){
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .site-footer-inner,.footer-inner{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .product-hero{gap:26px}
+}
+@media(max-width:680px){
+ html{scroll-padding-top:76px}
+ .hero,.content,.product-hero,.section,.section-title,.crumb{width:min(100% - 32px,1180px)}
+ .grid{grid-template-columns:minmax(0,1fr);gap:14px}
+ .hero-art{width:calc(100% - 32px);margin:18px auto 26px;min-height:150px;padding:22px}
+ .product-hero{grid-template-columns:minmax(0,1fr);gap:22px;padding:22px 0}
+ .product-hero .photo{max-height:390px}
+ .product-hero .photo img{max-height:380px}
+ .product-hero .info h1{font-size:clamp(29px,8vw,40px)}
+ .site-footer-inner,.footer-inner{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}
+ .site-footer-inner>div:first-child,.footer-inner>div:first-child{grid-column:1/-1}
+ .site-footer-bottom,.footer-bottom{align-items:flex-start;flex-direction:column;gap:7px}
+ .site-footer{padding-left:16px!important;padding-right:16px!important}
+ .site-footer-links a,.footer-col a{font-size:11px}
+}
+@media(max-width:380px){
+ .site-footer-inner,.footer-inner{grid-template-columns:minmax(0,1fr)}
+ .site-footer-inner>div:first-child,.footer-inner>div:first-child{grid-column:auto}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body><div class="announcement">A little love for your everyday glow · Beauty, care &amp; little luxuries · Order via WhatsApp</div><header class="header"><nav class="nav"><a class="brand" href="/" aria-label="Blush and Bloom home"><span class="brand-mark">b.</span><span class="brand-name">blush <em>&amp;</em> bloom</span></a><div class="navlinks"><a href="/shop">Shop</a><a href="/categories">Categories</a><a href="/beauty-guides">Beauty journal</a><a href="/routine-inspiration">Routine inspiration</a></div><div class="nav-actions"><a class="icon-btn" href="/shop" aria-label="Browse all products">⌕</a><button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button></div></nav></header><div class="bb-menu-scrim" id="bb-menu-scrim" hidden></div><aside class="bb-drawer" id="bb-drawer" aria-label="Blush and Bloom navigation" aria-hidden="true"><div class="bb-drawer-top"><a class="bb-drawer-brand" href="/"><span class="bb-drawer-mark">b.</span><span>blush <em>&amp;</em> bloom</span></a><button class="bb-drawer-close" id="bb-drawer-close" type="button" aria-label="Close menu">×</button></div><div class="bb-drawer-intro"><span class="bb-drawer-kicker">A LITTLE SPACE FOR YOU</span><h2>Find your<br><em>lovely.</em></h2><p>Everyday beauty, little rituals and feel-good favourites.</p><span class="bb-drawer-flower">✿</span></div><nav class="bb-drawer-links" aria-label="Main menu"><a href="/shop"><span class="bb-link-index">01</span><span>Shop all products</span><b>↗</b></a><a href="/categories"><span class="bb-link-index">02</span><span>Categories</span><b>↗</b></a><a href="/routine-inspiration"><span class="bb-link-index">03</span><span>Routine inspiration</span><b>↗</b></a><a href="/beauty-guides"><span class="bb-link-index">04</span><span>Beauty journal &amp; guides</span><b>↗</b></a><a href="/#story"><span class="bb-link-index">05</span><span>Our story</span><b>↗</b></a><a href="/#faq"><span class="bb-link-index">06</span><span>Help &amp; FAQs</span><b>↗</b></a></nav><a class="bb-drawer-chat" href="https://wa.me/254113922444?text=Hello%20Blush%20%26%20Bloom%2C%20I%27d%20love%20some%20help." target="_blank" rel="noopener"><span>♡</span><span><strong>Let's chat beauty</strong><small>Order or ask us on WhatsApp</small></span><b>↗</b></a><p class="bb-drawer-signoff">FEEL LOVELY. BE YOU. <span>✿</span></p></aside><main><div class="crumb"><a href="/">Home</a>　/　Beauty Journal & Guides</div><section class="hero"><span class="eyebrow">THE BEAUTY JOURNAL</span><h1>A little knowledge.<br><em>A lot of lovely.</em></h1><p>Friendly, practical reads to help you understand product types, compare labels and build simple everyday routines. Explore our beauty guides below.</p></section><div class="hero-art"><strong>Thoughtful tips for the little rituals that make you feel like you.</strong><span>✿</span></div><div class="section-title"><span class="eyebrow">READ, EXPLORE, DISCOVER</span><h2>Beauty notes for real life.</h2><p>Start with a topic that feels right for you.</p></div><section class="grid"><a class="card" href="/beauty-guides/choosing-skincare-products-in-kenya"><small>BEAUTY GUIDE · 01</small><h2>How to choose skincare</h2><p>A practical checklist for comparing product names, ingredients, sizes and labels.</p><span class="arrow">Read the guide ↗</span></a><a class="card" href="/beauty-guides/simple-haircare-routine"><small>BEAUTY GUIDE · 02</small><h2>Build a simple hair-care routine</h2><p>Understand the roles of shampoo, treatments and hair food.</p><span class="arrow">Read the guide ↗</span></a><a class="card" href="/beauty-guides/simple-skincare-routine-kenya"><small>BEAUTY GUIDE · 03</small><h2>A simple skincare routine</h2><p>Understand cleansing, moisturising and daytime sun protection.</p><span class="arrow">Read the guide ↗</span></a><a class="card" href="/beauty-guides/choosing-sunscreen-kenya"><small>BEAUTY GUIDE · 04</small><h2>Choosing sunscreen in Kenya</h2><p>Know what to check on SPF, broad-spectrum wording and product labels.</p><span class="arrow">Read the guide ↗</span></a><a class="card" href="/beauty-guides/body-lotion-buying-guide-kenya"><small>BEAUTY GUIDE · 05</small><h2>Choosing body lotion</h2><p>Compare ingredients, skin feel, sizes and label directions.</p><span class="arrow">Read the guide ↗</span></a></section></main><footer class="site-footer"><div class="footer-inner"><div><a class="footer-brand" href="/">blush <em>&amp;</em> bloom ✳</a><p class="footer-copy">A softer kind of self-care. Discover everyday skincare, haircare and lovely little rituals, thoughtfully brought together for Kenya.</p><small>KENYA · ONLINE BEAUTY STORE</small></div><div class="footer-col"><h3>Explore</h3><a href="/shop">Shop all products</a><a href="/categories">Categories</a><a href="/routine-inspiration">Routine inspiration</a><a href="/beauty-guides">Beauty journal</a></div><div class="footer-col"><h3>Beauty journal</h3><a href="/beauty-guides/choosing-skincare-products-in-kenya">How to choose skincare</a><a href="/beauty-guides/simple-haircare-routine">Build a simple hair-care routine</a><a href="/beauty-guides/simple-skincare-routine-kenya">A simple skincare routine</a><a href="/beauty-guides/choosing-sunscreen-kenya">Choosing sunscreen in Kenya</a></div><div class="footer-col"><h3>A little help?</h3><p>Not sure what belongs in your routine? Let's find your next lovely thing together.</p><a class="footer-chat" href="https://wa.me/254113922444?text=Hello%20Blush%20%26%20Bloom" target="_blank" rel="noopener">Chat on WhatsApp ↗</a></div></div><div class="footer-bottom"><span>© 2026 Blush &amp; Bloom. Made with a little love.</span><span>Feel lovely. Be you. ✿</span></div></footer><script>(function(){const t=document.getElementById('menu-toggle'),d=document.getElementById('bb-drawer'),s=document.getElementById('bb-menu-scrim'),c=document.getElementById('bb-drawer-close');if(!t||!d||!s||!c)return;let timer;function open(){clearTimeout(timer);s.hidden=false;d.setAttribute('aria-hidden','false');t.setAttribute('aria-expanded','true');t.setAttribute('aria-label','Close menu');t.textContent='×';document.body.style.overflow='hidden';requestAnimationFrame(()=>{s.classList.add('is-open');d.classList.add('is-open')});c.focus()}function close(){d.classList.remove('is-open');s.classList.remove('is-open');d.setAttribute('aria-hidden','true');t.setAttribute('aria-expanded','false');t.setAttribute('aria-label','Open menu');t.textContent='☰';document.body.style.overflow='';timer=setTimeout(()=>{if(!d.classList.contains('is-open'))s.hidden=true},430);t.focus()}t.addEventListener('click',()=>d.classList.contains('is-open')?close():open());c.addEventListener('click',close);s.addEventListener('click',close);d.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&d.classList.contains('is-open'))close()})})();</script></body></html>
